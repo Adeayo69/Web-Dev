@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB-DEV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+        <link rel="shortcut icon" href="img/webdev page icon.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="head">
+        <header >
+            <img src="./img/wedev lockup.svg" alt="">
+            <button>Resources</button>
+            <button>Discover</button>
+            <button>Baseline</button>
+            <button>How to use baseline</button>
+            <button>Blog</button>
+            <button>Case Studies</button>
+            <input type="text" placeholder="Search">
+            <img src="./img/brightness-high-fill.svg" class="icon1" alt="">
+            <select name="" id="select">
+                <option value="">English</option>
+                <option value="">Deutsch</option>
+                <option value="">Espanol - American latina</option>
+                <option value="">Francais</option>
+                <option value="">Indonesia</option>
+                <option value="">Italiano</option>
+            </select>
+            <button class="sign-btn">Sign in</button>
+        </header>
+    </div> <br><br><br><br>
+
+
+
+
+
+    <div>
+        <div class="guide">Guidance to build modern web experiences that work on any browser.</div>
+        <div class="chrome">Chrome is back at Google I/O May 19-20! <a class="reg" href="">Register now</a></div>
+    </div>
+
+
+    <div class="container">
+        <div class="head">
+            <h3>Building a better<br>web, together</h3>
+            <p>We want to help you build beautiful, accessible, fast, and secure <br>websites that work cross-browser,
+                and
+                for all of your users. This <br> site is our home for content to help you on that journey, written by
+                <br> members
+                of the Chrome team, and external experts who specialize <br> in web development topics such as
+                accessibility,
+                performance, <br> design, and more.
+            </p>
+        </div>
+        <img src="https://web.dev/static/images/home-blue_720.png" alt="">
+    </div>
+
+
+    <div class="card-holder">
+
+        <div class="card-a">
+            <img src="https://web.dev/static/images/ai-feature_480.png" alt="">
+            <h3><a href="">AI and the web</a></h3>
+            <p>Discover resources created to help you<br>understand and build performant, web-first<br>experiences
+                with AI.</p>
+            <button><a href="">Learn More</a></button>
+        </div>
+
+        <div class="card-b">
+            <img src="https://web.dev/static/images/inp-icon-only_480.jpg" alt="">
+            <h3><a href="">Optimize INP</a></h3>
+            <p>Interaction to Next Paint (INP) is now a Core <br> Web Vital metrics. Start measuring and <br>optimizing
+                your site's INP.</p>
+            <button><a href="">Learn More</a></button>
+        </div>
+
+        <div class="card-c">
+            <img src="https://web.dev/static/identity/image/hero-identity_480.png" alt="">
+            <h3><a href="">Payments & Identity</a></h3>
+            <p>Read up on the latest features and best <br> practices when it comes to identity and <br> payment
+                processing.</p>
+            <button><a href="">Learn More</a></button>
+        </div>
+
+
+    </div>
+
+
+
+
+    <div class="explore">
+        <div class="ex">
+            <h2>Explore the web platform</h2>
+            <button class="but"><a href="">Start exploring</a></button>
+        </div>
+        <p>The web platform is a constantly evolving ecosystem of browser features and APIs for developers to make <br>
+            websites that are easy and delightful to use. These pages are pathways for you to dive into each part of the
+            web <br> platform on web.dev—at your pace.
+        </p>
+
+        <div class="course">
+
+            <div class="course-1">
+                <a href="https://web.dev/html"><img class="img" width="24" height="24"
+                        src="https://img.icons8.com/forma-light-filled/24/228BE6/image.png" alt="HTML" /></a>
+                <h3><a href="http://web.dev/html">HTML</a></h3>
+                <p>HTML is the document layer of the web,<br> providing structure and semantics for pages.</p>
+                <button><a href="">Learn More</a></button>
+            </div>
+
+            <div class="course-2">
+                <a href="http://web.dev/css"><img class="img"
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAABO0lEQVR4nO2ZX0oDMRCH89BbaJFk2zuItXg0X+3M9qkUL+C/A0i9j7szeIjFlJSFilgkWWJmZT6Y5/y+zcw+TIxRFEURj13R0iK/OGRyQJ1D9lkKqLPArQV+djVdDw5+c+snFug+W2D8VWgbMqR/+ZLh8SiRFn5Fy+Lhsa+Udup73gupx2iBw8CWD+5DhcGOF8j5t4ktoC7lBrykMoryx7ixz4ATENqpAMopowKoAl4FYigd2IkTAHqdr9/Pvp8zu2vOLdBOvEAIeuqsqm6n4gWGnmdUAFVg3AKzsQ+xBdr9JFHV7dQivYkXyN2C/3KtQsWDY99+yE20wGHFLeYG+CFa4GL9cemAPoW00MKkEFbb5cPzxqQSHheKSgBvBj1wfLmJhQV+CsOU/YkJuQnr9KpurwYHVxRFMbnZA3/MHCSvStvqAAAAAElFTkSuQmCC"
+                        alt="CSS"></a>
+                <h3><a href="http://web.dev/css">CSS</a></h3>
+                <p>CSS is the presentation layer of the web, and <br> allows you to make your web pages look <br>exactly
+                    like you
+                    imagine.</p>
+                <button><a href="">Learn More</a></button>
+            </div>
+
+            <div class="course-3">
+                <a href="http://web.dev/javascript"><img class="img" width="48" height="48"
+                        src="https://img.icons8.com/fluency-systems-filled/48/228BE6/wall-clock.png"
+                        alt="Javascript" /></a>
+                <h3><a href="http://web.dev/javascript">JavaScript</a></h3>
+                <p>JavaScript adds rich interactivity to web <br>pages, so you can build websites that help <br>users to
+                    perform
+                    tasks and accomplish goals.</p>
+                <button><a href="">Learn More</a></button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+    <div class="learn-web">
+        <div class="start">
+            <h2>Learn the web platform</h2>
+            <button class="strt-learning"><a href="">Start exploring</a><button>
+        </div>
+        <p>New to the web platform? We've got you covered! Dive into each layer, with courses curated specifically for
+            <br> beginners to HTML, CSS, and JavaScript.
+        </p>
+
+        <div class="learn">
+
+            <div class="learn-1">
+                <a href="web.dev/learn/html"><img class="image" src="https://web.dev/static/learn/html/card_480.png"
+                        alt="" /></a>
+                <h3><a href="http://web.dev/learn/html">Learn HTML</a></h3>
+                <p>A solid overview of HTML for developers, <br> from novice to expert level HTML.</p>
+                <button><a href="">Learn More</a></button>
+            </div>
+
+            <div class="learn-2">
+                <a href="http://web.dev/learn/css"><img class="image"
+                        src="https://web.dev/static/learn/css/card_480.png" alt=""></a>
+                <h3><a href="http://web.dev/learn/css"> Learn CSS</a></h3>
+                <p>A guide to CSS with modules covering <br> everything from accessibility to z-index.</p>
+                <button><a href="">Learn More</a></button>
+            </div>
+
+            <div class="learn-3">
+                <a href="http://web.dev/learn/javascript"><img class="image"
+                        src="https://web.dev/static/learn/javascript/card_480.png" alt="Javascript" /></a>
+                <h3><a href="http://web.dev/learn/javascript">Learn JavaScript</a></h3>
+                <p>An in-depth course on the basics of <br>JavaScript.
+                <p>
+                    <button><a href="">Learn More</a></button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+    <div class="news-banner">
+        <div class="banner-content">
+            <h1>Keep up on web development news</h1>
+            <p>Read our blog to learn the latest news in web development, including new web platform features, updates
+                to Baseline, AI, Core <br> Web Vitals, and more.</p>
+            <a href="https:/web.dev/blog" class="btn-primary">Read the blog</a>
+        </div>
+        <div class="banner-image">
+            <img src="https://web.dev/static/images/blog-header_480.png" alt="Web Dev Illustration">
+        </div>
+    </div>
+
+
+
+    <!-- =====================================================================
+                                   Baseline 
+==========================================================================-->
+
+    <div class="baseline">
+        <div class="baseline-intro">
+            <h2>Baseline</h2><br>
+            <p>Get up to speed with the latest updates and <br> news on <a href="https://web.dev/baseline"
+                    class="blue-link">Baseline</a>.</p>
+            <a href="https://web.dev/baseline" class="More-base">More on Baseline</a>
+        </div>
+
+
+
+        <div class="baseline-grid">
+            <div class="month">
+                <a href="#" class="month-link">March 2026 Baseline monthly digest</a>
+                <p>Read about various happenings with Baseline during March 2026.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">February 2026 Baseline monthly digest</a>
+                <p>Read about various happenings with Baseline during February 2026.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">January 2026 Baseline monthly digest</a>
+                <p>Read about various happenings with Baseline during January 2026.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">December 2025 Baseline monthly digest</a>
+                <p>Read about various happenings with Baseline during December 2025.</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- ===========================================================
+                    CSS and UI Design
+ =============================================================== -->
+
+    <div class="CSS-UI">
+        <div class="CSS-intro">
+            <h2>CSS and UI design</h2><br>
+            <p>Learn the latest tips and techniques to use <br> in your work, right now.
+            </p>
+            <a href="https://web.dev/css" class="More-base">Explore CSS </a>
+        </div>
+
+
+
+        <div class="CSS-grid">
+            <div class="month">
+                <a href="#" class="month-link">Adapting typography to user preference using CSS</a>
+                <p>Adapt a font to your users' preferences, so they're maximally comfortable reading your content.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">New CSS color spaces and functions in all major engines</a>
+                <p>All major engines now support the new CSS color spaces and functions. Find out how they can bring
+                    vibrancy to your designs.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">What are source maps?</a>
+                <p>Improve web debugging experience with source maps.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">CSS subgrid</a>
+                <p>Subgrid is now interoperable across all three major engines. Find out how to use it.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =======================================================================
+                         Core Web Vitals
+ =========================================================================== -->
+    <div class="baseline">
+        <div class="baseline-intro">
+            <h2>Core Web Vitals</h2><br>
+            <p>Build faster websites and apps by <br> understanding Core Web Vitals and other <br>metrics.</p>
+            <a href="https://web.dev/performance" class="More-base">Explore Core Web Vitals</a>
+        </div>
+
+
+
+        <div class="baseline-grid">
+            <div class="month">
+                <a href="#" class="month-link">The most effective ways to <br>improve Core Web Vitals</a>
+                <p>A collection of best practices for optimizing websites' Core Web Vitals performance based on the
+                    state of the web.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">How to optimize INP</a>
+                <p>Learn how to optimize for the Interaction to Next Paint metric.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Common misconceptions <br> about how to optimize LCP</a>
+                <p>Explore common misconceptions about optimizing Largest Contentful Paint by looking beyond image
+                    optimization and considering factors like Time to First Byte and resource load delay.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Best practices for measuring <br> Web Vitals in the field</a>
+                <p>Best practices for measuring Web Vitals in the field</p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <!-- ===========================================================
+                    Progressive Web App
+================================================================ -->
+
+    <div class="CSS-UI">
+        <div class="CSS-intro">
+            <h2>Progressive Web Apps</h2><br>
+            <p>Create capable web experiences.
+            </p>
+            <a href="https://web.dev/explore/progressive-web-apps" class="More-base">More on PWA </a>
+        </div>
+
+
+
+        <div class="CSS-grid">
+            <div class="month">
+                <a href="https://web.dev/learn/pwa" class="month-link">Learn PWA</a>
+                <p>A course that breaks down every aspect of modern progressive web app development.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">TransformStream is now supported cross browser.</a>
+                <p>All major engines now support the new CSS color spaces and functions. Find out how they can bring
+                    vibrancy to your designs.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">New patterns for amazing apps</a>
+                <p>Dive into a fantastic collection of new patterns for amazing apps, including clipboard patterns, file
+                    patterns, and advanced app patterns.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Project Fugu API showcase</a>
+                <p>On the Chrome Developers site, explore capabilities APIs.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =======================================================================
+                         Accessible for all
+ =========================================================================== -->
+    <div class="baseline">
+        <div class="baseline-intro">
+            <h2>Accessible for all</h2><br>
+            <p>Learn how to make your sites more <br> accessible for people with disabilities, <br>whether permanent,
+                temporary, or <br>situational.</p>
+            <a href="https://web.dev/accessibility" class="More-base">More on accessibility</a>
+        </div>
+
+        <div class="baseline-grid">
+            <div class="month">
+                <a href="#" class="month-link">Learn Accessibility</a>
+                <p>Our new course is a great entry point and reference for accessibility topics..</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Testing web design color contrast</a>
+                <p>An overview of three tools and techniques for testing and verifying accessible color contrast of your
+                    design.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Building the main navigation for a website</a>
+                <p>This tutorial describes how to build an accessible main navigation of a website. You learn about
+                    semantic HTML, accessibility, and how using ARIA attributes can sometimes do more harm than good.
+                </p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Community highlight: Melanie Sumner</a>
+                <p>Read our interview with Melanie, a software engineer who specializes in digital accessibility.</p>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <!-- ===========================================================
+                   Payments and identity
+================================================================ -->
+
+    <div class="CSS-UI">
+        <div class="CSS-intro">
+            <h2>Payments and identity</h2><br>
+            <p>Find the latest techniques and best <br> practices for payments and helping users <br>safely log into
+                your sites and apps.
+            </p>
+            <a href="https://web.dev/identity" class="More-base">More on identity</a>
+        </div>
+
+
+
+        <div class="CSS-grid">
+            <div class="month">
+                <a href="https://web.dev/learn/pwa" class="month-link">Create a passkey for passwordless logins</a>
+                <p>Passkeys make user accounts safer, simpler, easier to use.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Sign in with a passkey</a>
+                <p>Create a sign in experience that uses passkeys while still accommodating existing password users.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Web payments overview</a>
+                <p>Learn more about Web Payments and how they work.</p>
+            </div>
+            <div class="month">
+                <a href="#" class="month-link">Payment and address form best practices</a>
+                <p>Maximize conversions by helping your users complete address and payment forms as quickly and easily
+                    as possible.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="contain">
+        <h2>Developer Newsletter</h2><br>
+        <p class="onep">Get the latest news, techniques and updates straight to your inbox.</p>
+        <form action=""><br><br>
+            <div class="all-names">
+                <div>
+                    <p class="input1">First Name</p>
+                    <input type="text" placeholder="First Name" class="input1">
+                </div>
+                <div>
+                    <p class="input1">Last Name</p>
+                    <input type="text" placeholder="Last Name" class="input1">
+                </div>
+            </div><br>
+            <p class="input1">Your Email</p>
+            <input type="text" placeholder="Your Email" class="input1"> <br><br>
+            <p class="input1">Country</p>
+            <select name="" id="" class="input1">
+                <option value="">Afghanistan (افغانستان)</option>
+                <option value="">Åland Islands (Åland)</option>
+                <option value="">Albania (Shqipëria)</option>
+                <option value="">Algeria (الجزائر)</option>
+                <option value="">American Samoa</option>
+                <option value="">Andorra</option>
+                <option value="">Angola</option>
+                <option value="">Anguilla</option>
+                <option value="">Antarctica</option>
+                <option value="">Antigua and Barbuda</option>
+                <option value="">Agentina</option>
+                <option value="">Armenia (Հայաստանի Հանրապետութիւն)</option>
+                <option value="">Aruba</option>
+                <option value="">Ascension Island</option>
+                <option value="">Australia</option>
+                <option value="">Austria (Österreich)</option>
+                <option value="">United State</option>
+            </select><br><br><br><br>
+            <p class="onep">Don't worry, no spam here! Your information will only be used for web.dev and Chrome related
+                updates and
+                our emails are typically no more than 1-2 times a month. You can unsubscribe anytime.</p><br><br><br>
+
+            <div class="checkbox">
+                <label>
+                    <input type="checkbox">
+                    Add me to the web.dev mailing list.
+                </label> <br>
+
+                <label>
+                    <input type="checkbox">
+                    I accept Google's <a href="">Terms and Conditions</a> and acknowledge that my information will be
+                    used
+                    in accordance
+                    with Google's <a href="">Privacy Policy</a> .
+                </label>
+            </div><br><br>
+
+            <div class="reCAPTCHA">
+                <div>
+                    <input type="checkbox" name="" id=""> I'm not a robot <br>
+                    reCAPTCHA is changing its <br>terms of service. <a href="">Take action.</a>
+                </div>
+                <div class="reCAPTCHA-image">
+                    <img src="img/RecaptchaLogo.svg.png" alt="">
+                </div>
+            </div><br>
+
+            <button class="formbtn">subscribe</button>
+        </form>
+    </div>
+
+
+    <div class="footer-end">
+        <div>
+            <img class="logo-end"
+                src="//www.gstatic.com/devrel-devsite/prod/v78ce60439c72b9da3632137223a86ae38b78a872a1f6dee1b5c1c8cfa57fe81d/web/images/lockup.svg"
+                alt="">
+
+            <p>We want to help you build beautiful, accessible, fast, and secure websites that <br>work cross-browser,
+                and
+                for all of your users. This site is our home for content <br> to help you on that journey, written by
+                members of the Chrome team, and <br> external experts.</p>
+        </div>
+        <nav class="footer-nav">
+            <p>Contribute</p><br>
+            <ol><a href="">File a bug</a></ol><br>
+            <ol><a href="">See open issues</a></ol><br>
+        </nav>
+
+        <nav class="footer-nav">
+            <p>Related Content</p><br>
+            <ol><a href="">Chrome for Developers</a></ol><br>
+            <ol><a href="">Chromium updates</a></ol><br>
+            <ol><a href="">Case studies</a></ol><br>
+            <ol><a href="">Podcasts & shows</a></ol> <br>
+        </nav>
+
+        <nav class="footer-nav">
+            <p>Follow</p><br>
+            <ol><a href="">@ChromiumDev on X</a></ol><br>
+            <ol><a href="">YouTube</a></ol><br>
+            <ol><a href="">Chrome for Developers on <br>LinkedIn
+                </a></ol><br>
+            <ol><a href="">RSS</a></ol><br>
+        </nav>
+
+    </div>
+    <hr>
+
+    <div class="footer-terms-language">
+        <div>
+            <a href="">Terms</a>|<a href="">Privacy</a>
+        </div>
+        <div>
+            <select name="" id="select">
+                <option value="">English</option>
+                <option value="">Deutsch</option>
+                <option value="">Espanol - American latina</option>
+                <option value="">Francais</option>
+                <option value="">Indonesia</option>
+                <option value="">Italiano</option>
+            </select>
+        </div>
+    </div>
+</body>
+
+</html>
