@@ -4,7 +4,7 @@
     margin: 0;
 }
 
-.head {
+.head header{
     background: #FFFFFF;
 }
 
@@ -15,11 +15,13 @@
     justify-content: space-between;
     gap: 15px;  
     z-index: 100; 
-    background-color: #FFFFFF;
-    top: 0;
-    left: 0;          
+    background-color: #FFFFFF;         
     width: 100%;
     padding: 0 20px;
+}
+
+.head svg {
+    display: none;
 }
 
 .head img {
@@ -809,8 +811,24 @@ form p {
 @media screen and (max-width: 1024px) {
     /* Header adjustments */
     .head header {
-        flex-wrap: wrap;
-        position: relative; 
+        padding: 10px 40px;
+        width: 100%;
+        z-index: 100;
+        position: fixed;
+        background-color: white;
+        top: 0px;
+    }
+
+    .head svg {
+        display: inline-block;
+    }
+
+    .head header input {
+        display: inline-block;
+    }
+
+     header button {
+        display: none;
     }
     
     .head img {
@@ -876,6 +894,14 @@ form p {
    MOBILE RESPONSIVE (Max width: 768px)
    ========================================================================= */
 @media screen and (max-width: 768px) {
+    .head svg {
+        display: inline-block;
+    }
+
+     header button {
+        display: none;
+    }
+    
     .head h3 {
         font-size: 36px;
         padding-left: 0;
@@ -891,12 +917,8 @@ form p {
         gap: 2px;
     }
 
-    header button {
-        display: none;
-    }
-
      header input {
-        width: 70px;
+        display: none;
     }
 
     .head select {
